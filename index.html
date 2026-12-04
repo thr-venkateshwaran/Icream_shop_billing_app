@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IceBill — Chill Buddy Billing</title>
+    <link rel="stylesheet" href="./src/styles/variables.css" />
+    <link rel="stylesheet" href="./src/styles/app.css" />
+    <link rel="stylesheet" href="./src/styles/print.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- React 18 & Babel Standalone (vendored locally for fast offline POS use) -->
+    <script src="./vendor/react.production.min.js"></script>
+    <script src="./vendor/react-dom.production.min.js"></script>
+    <script src="./vendor/babel.min.js"></script>
+
+    <!-- Data & Utilities -->
+    <script src="./src/data/defaultData.js"></script>
+    <script src="./src/utils/currency.js"></script>
+    <script src="./src/utils/dateTime.js"></script>
+    <script src="./src/utils/storage.js"></script>
+    <script src="./src/utils/pdfReceipt.js"></script>
+
+    <!-- Reusable React Components -->
+    <script type="text/babel" src="./src/components/Header.jsx"></script>
+    <script type="text/babel" src="./src/components/DashboardStats.jsx"></script>
+    <script type="text/babel" src="./src/components/ProductCard.jsx"></script>
+    <script type="text/babel" src="./src/components/MenuGrid.jsx"></script>
+    <script type="text/babel" src="./src/components/ProductModal.jsx"></script>
+    <script type="text/babel" src="./src/components/PaymentSection.jsx"></script>
+    <script type="text/babel" src="./src/components/CartPanel.jsx"></script>
+    <script type="text/babel" src="./src/components/ReceiptModal.jsx"></script>
+    <script type="text/babel" src="./src/components/ShopSettingsModal.jsx"></script>
+    <script type="text/babel" src="./src/components/BillHistory.jsx"></script>
+    <script type="text/babel" src="./src/App.jsx"></script>
+    <script type="text/babel" src="./src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+*.tmp
+__pycache__/
+node_modules/
+dist/
+build/
+
+# Generated receipt PDFs
+IceBill-*.pdf

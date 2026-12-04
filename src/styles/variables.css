@@ -1,0 +1,29 @@
+:root {
+  --bg-cream: #FFF9F3;
+  --bg-surface: #FFFFFF;
+  --bg-soft-pink: #FCE8F0;
+  --bg-soft-purple: #F3ECFC;
+
+  --pink-accent: #E36493;
+  --pink-hover: #CF4F7F;
+  --purple-accent: #8B65C8;
+  --purple-hover: #754FB4;
+
+  --border-soft: #EBDCEB;
+  --border-strong: #D6C1DF;
+
+  --text-primary: #2B1E36;
+  --text-secondary: #5E4E6D;
+  --text-muted: #847494;
+
+  --danger: #C93B5B;
+  --danger-bg: #FDECEF;
+  --success: #1E7E52;
+  --success-bg: #EAF8F1;
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --shadow-card: 0 4px 16px rgba(74, 42, 92, 0.06);
+  --shadow-modal: 0 18px 40px rgba(43, 30, 54, 0.22);
+}
